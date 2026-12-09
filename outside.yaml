@@ -36,7 +36,7 @@
     weighs more than 64 MiB.
 - name: claude-plugins:learn-with-coursera
   reason: 'claude-plugins:learn-with-coursera cannot be read as a plugin: No .claude-plugin/plugin.json
-    in /tmp/atlas-marketplace-y6srl0of/skills-ac28fd6ebf8584e3ee196159bd6d4514fa07de0f/.learn-with-coursera.named/learn-with-coursera,
+    in /tmp/atlas-marketplace-39v9kyq2/skills-ac28fd6ebf8584e3ee196159bd6d4514fa07de0f/.learn-with-coursera.named/learn-with-coursera,
     and nothing a plugin brings.'
 - name: claude-plugins:mintlify
   reason: 'claude-plugins:mintlify cannot be read as a plugin: .mcp.json has a server
