@@ -36,7 +36,7 @@
     weighs more than 64 MiB.
 - name: claude-plugins:learn-with-coursera
   reason: 'claude-plugins:learn-with-coursera cannot be read as a plugin: No .claude-plugin/plugin.json
-    in /tmp/atlas-marketplace-jvcpqe1z/skills-ac28fd6ebf8584e3ee196159bd6d4514fa07de0f/.learn-with-coursera.named/learn-with-coursera,
+    in /tmp/atlas-marketplace-c3x27bsc/skills-ac28fd6ebf8584e3ee196159bd6d4514fa07de0f/.learn-with-coursera.named/learn-with-coursera,
     and nothing a plugin brings.'
 - name: claude-plugins:mintlify
   reason: 'claude-plugins:mintlify cannot be read as a plugin: .mcp.json has a server
@@ -66,8 +66,8 @@
 - name: claude-plugins:sap-mdk-server
   reason: The plugin is named mdk-mcp, not sap-mdk-server as its item says.
 - name: claude-plugins:semgrep
-  reason: 'scripts/hook-darwin-arm64 is compiled, which no reviewer can read: the
-    marketplace takes source.'
+  reason: 'scripts/hook-linux-arm64 is compiled, which no reviewer can read: the marketplace
+    takes source.'
 - name: claude-plugins:shopify-ai-toolkit
   reason: The plugin is named shopify-plugin, not shopify-ai-toolkit as its item says.
 - name: claude-plugins:stackhawk-hawkscan
@@ -80,7 +80,7 @@
 - name: claude-plugins:vanta-mcp-plugin
   reason: The plugin is named vanta, not vanta-mcp-plugin as its item says.
 - name: claude-plugins:vibe-prospecting
-  reason: The plugin is named vpai, not vibe-prospecting as its item says.
+  reason: GitHub has no explorium-ai/vibeprospecting-plugin at ca43f6d92395462d8915dc31364bbce6a83e4006.
 - name: claude-plugins:vsql-extension-builder
   reason: The plugin is named villagesql, not vsql-extension-builder as its item says.
 - name: claude-plugins:xcode
